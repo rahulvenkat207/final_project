@@ -230,12 +230,21 @@ document.addEventListener("DOMContentLoaded", () => {
     switchToValidationTab();
     runValidation();
   });
-  document.getElementById("btn-export")?.addEventListener("click", async () => {
+  document.getElementById("btn-export")?.addEventListener("click", () => {
     try {
-      await navigator.clipboard.writeText(builder.getWorkflow());
-      showToast("JSON copied to clipboard", "success");
+      const json = builder.getWorkflow();
+      const blob = new Blob([json], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "workflow-export.json";
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      showToast("Workflow JSON downloaded", "success");
     } catch {
-      showToast("Failed to copy JSON", "error");
+      showToast("Failed to export JSON", "error");
     }
   });
 

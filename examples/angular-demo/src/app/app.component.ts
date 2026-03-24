@@ -51,9 +51,19 @@ export class AppComponent {
     this.builder.loadSample();
   }
 
-  async onExport(): Promise<void> {
-    await navigator.clipboard.writeText(this.builder.getWorkflow());
-    this.toastMessage = "JSON copied to clipboard";
+  onExport(): void {
+    const json = this.builder.getWorkflow();
+    const blob = new Blob([json], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "workflow-export.json";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    URL.revokeObjectURL(url);
+
+    this.toastMessage = "Workflow JSON downloaded";
     window.setTimeout(() => {
       this.toastMessage = null;
     }, 1800);

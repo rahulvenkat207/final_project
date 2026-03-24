@@ -186,7 +186,7 @@ export class BaseWorkflowNode extends LGraphNode {
     const summaryY = 54;
     const textMaxWidth = this.size[0] - 20;
 
-    ctx.font = "700 17px Inter, sans-serif";
+    ctx.font = "700 15px Inter, sans-serif";
     ctx.fillStyle = "#111827";
     this.drawTruncatedText(ctx, this.title, 12, titleY, textMaxWidth);
 
@@ -201,7 +201,7 @@ export class BaseWorkflowNode extends LGraphNode {
       const summary = this.formatParamSummary(this.params);
       if (summary) {
         ctx.fillStyle = "#374151";
-        ctx.font = "14px Inter, sans-serif";
+        ctx.font = "13px Inter, sans-serif";
         this.drawTruncatedText(ctx, summary, 12, summaryY, textMaxWidth);
       }
     }

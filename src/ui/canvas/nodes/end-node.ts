@@ -1,22 +1,22 @@
 // @ts-ignore
-import { LiteGraph } from 'litegraph.js';
-import { BaseWorkflowNode } from './base-node';
+import { LiteGraph } from "litegraph.js";
+import { BaseWorkflowNode } from "./base-node";
 
 export class EndNode extends BaseWorkflowNode {
   constructor() {
     super();
-    this.addInput('in', 'event');
-    this.size = [140, 72];
+    this.addInput("in", "event");
+    this.size = [240, 110];
     this.layoutSlots();
   }
 
   override getWorkflowNodeType(): string {
-    return 'end';
+    return "end";
   }
 
   override formatParamSummary(params: any): string {
-    return '';
+    return "";
   }
 }
 
-LiteGraph.registerNodeType('c1x/end', EndNode);
+LiteGraph.registerNodeType("c1x/end", EndNode);

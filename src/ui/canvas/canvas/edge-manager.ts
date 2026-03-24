@@ -63,8 +63,11 @@ export class EdgeManager {
         // Skip engine sync during graph reconstruction - EngineSync handles that separately
         if (this.isSyncing) return;
 
-        const sourceId = node.workflowNodeId;
-        const targetId = targetNode.workflowNodeId;
+        // IMPORTANT: In LiteGraph's onNodeConnectionChange, `node` is the node
+        // receiving the INPUT, and `targetNode` is the node providing the OUTPUT.
+        // So `targetNode` is source and `node` is target in DAG terms.
+        const sourceId = targetNode.workflowNodeId;
+        const targetId = node.workflowNodeId;
 
         if (sourceId && targetId) {
           // Verify with engine

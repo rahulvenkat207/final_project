@@ -57,10 +57,19 @@ export default function App() {
     setActiveTab("validation");
   }, []);
 
-  const handleExport = useCallback(async () => {
+  const handleExport = useCallback(() => {
     const json = builderRef.current?.getWorkflow() ?? "{}";
-    await navigator.clipboard.writeText(json);
-    setToast("JSON copied to clipboard");
+    const blob = new Blob([json], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "workflow-export.json";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    URL.revokeObjectURL(url);
+
+    setToast("Workflow JSON downloaded");
     window.setTimeout(() => setToast(null), 1800);
   }, []);
 
