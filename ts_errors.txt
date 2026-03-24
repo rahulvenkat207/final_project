@@ -1,0 +1,12 @@
+﻿src/engine/workflow-engine.ts(1,26): error TS2307: Cannot find module './event-bus' or its corresponding type declarations.
+src/engine/workflow-engine.ts(2,32): error TS2307: Cannot find module './history-manager' or its corresponding type declarations.
+src/engine/workflow-engine.ts(4,30): error TS2307: Cannot find module './dag-validator' or its corresponding type declarations.
+src/engine/workflow-engine.ts(5,47): error TS2307: Cannot find module './json-serializer' or its corresponding type declarations.
+src/modal/forms/split-form.ts(82,13): error TS2339: Property 'name' does not exist on type 'HTMLElement'.
+src/modal/modal-manager.ts(23,45): error TS7006: Parameter 'payload' implicitly has an 'any' type.
+src/modal/modal-manager.ts(25,54): error TS7006: Parameter 'n' implicitly has an 'any' type.
+src/renderer/canvas/edge-manager.ts(20,15): error TS2339: Property 'LINK_RENDER_MODE' does not exist on type '{ VERSION: number; CANVAS_GRID_SIZE: number; NODE_TITLE_HEIGHT: number; NODE_TITLE_TEXT_Y: number; NODE_SLOT_HEIGHT: number; NODE_WIDGET_HEIGHT: number; NODE_WIDTH: number; NODE_MIN_WIDTH: number; ... 77 more ...; getParameterNames(func: string): string[]; }'.
+src/renderer/sync/engine-sync.ts(59,47): error TS7006: Parameter 'payload' implicitly has an 'any' type.
+src/renderer/sync/engine-sync.ts(63,49): error TS7006: Parameter 'payload' implicitly has an 'any' type.
+src/renderer/sync/engine-sync.ts(67,45): error TS7006: Parameter 'payload' implicitly has an 'any' type.
+src/renderer/sync/engine-sync.ts(72,44): error TS7006: Parameter 'payload' implicitly has an 'any' type.

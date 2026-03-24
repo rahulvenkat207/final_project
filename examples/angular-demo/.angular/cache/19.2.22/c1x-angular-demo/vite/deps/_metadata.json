@@ -1,0 +1,52 @@
+{
+  "hash": "fadaeb15",
+  "configHash": "0d86718f",
+  "lockfileHash": "c00be9d4",
+  "browserHash": "90754938",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "9685b894",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "f928da4d",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "cb872d23",
+      "needsInterop": false
+    },
+    "c1x-workflow-builder": {
+      "src": "../../../../../../../../dist/index.js",
+      "file": "c1x-workflow-builder.js",
+      "fileHash": "57a84574",
+      "needsInterop": false
+    },
+    "litegraph.js": {
+      "src": "../../../../../../../../node_modules/litegraph.js/build/litegraph.js",
+      "file": "litegraph__js.js",
+      "fileHash": "2b7f304d",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-TAI7Q5OT": {
+      "file": "chunk-TAI7Q5OT.js"
+    },
+    "chunk-7JDM7FWN": {
+      "file": "chunk-7JDM7FWN.js"
+    },
+    "chunk-525HCWWY": {
+      "file": "chunk-525HCWWY.js"
+    },
+    "chunk-2SLMQRIO": {
+      "file": "chunk-2SLMQRIO.js"
+    }
+  }
+}
